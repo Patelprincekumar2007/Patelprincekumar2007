@@ -11,7 +11,7 @@
 <p><sub>Based in Surendranagar, Gujarat, India</sub></p>
 </td>
 <td width="40%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/250678860?v=4" width="180" alt="Prince Patel GitHub avatar" />
+<img src="WhatsApp%20Image%202026-12-31%20at%206.53.50%20PM.jpeg" width="180" alt="Prince Patel" />
 </td>
 </tr>
 </table>
